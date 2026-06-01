@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TBTF Academy — Finanza Personale 8-bit</title>
+  <meta name="description" content="Percorsi educativi sulla finanza personale del podcast Too Big To Fail. Impara a gestire i tuoi soldi, un livello alla volta." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ═══ NAVBAR ═══ -->
+<nav class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#" class="nav-logo">
+      <span class="nav-logo-text">TBTF<span>.academy</span></span>
+    </a>
+
+    <!-- HUD cuori -->
+    <div class="nav-hud" aria-label="Vite rimaste">
+      <span class="hud-heart full">♥</span>
+      <span class="hud-heart full">♥</span>
+      <span class="hud-heart full">♥</span>
+      <span class="hud-heart empty">♥</span>
+      <span class="hud-heart empty">♥</span>
+    </div>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#percorsi"     class="nav-link">PERCORSI</a></li>
+      <li><a href="#come-funziona" class="nav-link">COME FUNZIONA</a></li>
+      <li><a href="#podcast"      class="nav-link">PODCAST</a></li>
+      <li><a href="#faq"          class="nav-link">FAQ</a></li>
+    </ul>
+
+    <a href="#percorsi" class="btn btn-orange nav-cta">INIZIA ▶</a>
+
+    <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section class="hero" id="hero">
+  <!-- SCENA copertina TBTF: cielo · sole · montagne+neve · città · 3 figure -->
+  <div class="hero-scene" aria-hidden="true">
+    <div class="hero-sky"></div>
+
+    <div class="hero-sun"></div>
+
+    <div class="hero-clouds">
+      <div class="cloud">
+        <span class="ce"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="ce"></span>
+        <span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span>
+        <span class="ce"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="ce"></span>
+      </div>
+      <div class="cloud">
+        <span class="ce"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="ce"></span>
+        <span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span>
+        <span class="ce"></span><span class="cp"></span><span class="cp"></span><span class="cp"></span><span class="ce"></span>
+      </div>
+    </div>
+
+    <!-- Catena montuosa con neve sulle cime -->
+    <div class="hero-mountains">
+      <div class="mt mt-back"><span class="snow"></span></div>
+      <div class="mt mt-tall"><span class="snow"></span></div>
+      <div class="mt mt-mid"><span class="snow"></span></div>
+      <div class="mt mt-back2"><span class="snow"></span></div>
+      <div class="mt mt-tall2"><span class="snow"></span></div>
+      <div class="mt mt-mid2"><span class="snow"></span></div>
+    </div>
+
+    <!-- Skyline città in primo piano davanti alle montagne -->
+    <div class="hero-city">
+      <span class="bld b1"></span><span class="bld b2"></span><span class="bld b3"></span>
+      <span class="bld b4"></span><span class="bld b5"></span><span class="bld b6"></span>
+      <span class="bld b7"></span><span class="bld b8"></span><span class="bld b9"></span>
+      <span class="bld b10"></span><span class="bld b11"></span><span class="bld b12"></span>
+    </div>
+
+    <div class="hero-ground"></div>
+    <div class="hero-path"></div>
+
+    <!-- 3 figure di spalle che guardano le montagne -->
+    <div class="hero-people">
+      <div class="figure fig-1"></div>
+      <div class="figure fig-2"></div>
+      <div class="figure fig-3"></div>
+    </div>
+  </div>
+
+  <!-- SINISTRA: contenuto -->
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="hero-cursor">▶</span>
+      <span class="pixel-tag">NUOVO PERCORSO SBLOCCATO</span>
+    </div>
+
+    <h1 class="hero-title">
+      <span class="line1">FINANZA PERSONALE</span>
+      <span class="line2">SENZA GURU,</span>
+      <span class="line3">SENZA BULLSHIT.</span>
+    </h1>
+
+    <p class="hero-desc">
+      I percorsi educativi del podcast <strong>Too Big To Fail</strong> — pressapochisti, lazzaroni e concreti.
+      Un livello alla volta, senza jackets&amp;cravatte.
+    </p>
+
+    <!-- STATS — stile menu gioco -->
+    <div class="hero-stats">
+      <div class="stat-block">
+        <span class="stat-num" data-target="6">0</span>
+        <span class="stat-label">PERCORSI</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-num" data-target="42">0</span>
+        <span class="stat-label">LEZIONI</span>
+      </div>
+      <div class="stat-block">
+        <span class="stat-num" data-target="100">0</span>
+        <span class="stat-label">% GRATIS</span>
+      </div>
+    </div>
+
+    <div class="hero-ctas">
+      <a href="#percorsi" class="btn btn-orange btn-lg">⚔ INIZIA IL VIAGGIO</a>
+      <a href="#podcast"  class="btn btn-ghost  btn-lg">🎙 ASCOLTA IL PODCAST</a>
+    </div>
+  </div>
+
+  <!-- DESTRA: sprite + dialog box -->
+  <div class="hero-right">
+    <div class="sprite-wrap">
+      <div class="sprite" aria-hidden="true">
+        <div class="sprite-body"></div>
+        <div class="sprite-shadow"></div>
+      </div>
+    </div>
+
+    <!-- Dialog box stile Zelda -->
+    <div class="dialog-box" id="dialogBox">
+      <div class="dialog-name">VITTORIO</div>
+      <p class="dialog-text" id="dialogText">Benvenuto nell'accampamento, eroe. I tuoi soldi meritano un piano. Sei pronto?</p>
+      <span class="dialog-advance" aria-hidden="true">▼</span>
+    </div>
+
+    <!-- Minimap -->
+    <div class="hero-minimap">
+      <div class="minimap-label">MAPPA DEL REGNO</div>
+      <div class="minimap-grid" id="minimapGrid"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WORLD MAP BAR ═══ -->
+<div class="world-bar" aria-label="Mappa del percorso">
+  <div class="world-bar-inner">
+    <div class="world-bar-label">PERCORSO</div>
+    <div class="world-bar-path">
+      <div class="world-node active">
+        <span class="world-node-icon">⭐</span>
+        <span>BASE CAMP</span>
+      </div>
+      <div class="world-node done">
+        <span class="world-node-icon">🗡</span>
+        <span>RISCHIO</span>
+      </div>
+      <div class="world-node locked">
+        <span class="world-node-icon">🔒</span>
+        <span>ASSET</span>
+      </div>
+      <div class="world-node locked">
+        <span class="world-node-icon">🔒</span>
+        <span>ETF</span>
+      </div>
+      <div class="world-node locked">
+        <span class="world-node-icon">🔒</span>
+        <span>TASSE</span>
+      </div>
+      <div class="world-node locked">
+        <span class="world-node-icon">👑</span>
+        <span>BOSS</span>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ PERCORSI ═══ -->
+<section class="section percorsi-section" id="percorsi">
+  <div class="container">
+
+    <div class="section-header fade-in">
+      <span class="pixel-tag">SCEGLI IL TUO PERCORSO</span>
+      <h2 class="section-title">[ MAPPA DEI PERCORSI ]</h2>
+      <p class="section-sub">Ogni linea è un dungeon. Ogni lezione è una stanza. Completa tutto, diventa l'eroe delle tue finanze.</p>
+    </div>
+
+    <div class="quest-map">
+
+      <!-- ── LINEA 1 ── -->
+      <div class="quest-line fade-in">
+        <div class="line-header">
+          <span class="line-badge orange">LINEA 1</span>
+          <span class="line-name">BASE CAMP — Le Fondamenta</span>
+          <span class="line-free">GRATIS</span>
+        </div>
+        <div class="quests-row">
+
+          <div class="quest-card unlocked" data-quest="1">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">💰</span>
+              <div class="quest-num">LEZIONE 01</div>
+              <h3 class="quest-name">Perché i soldi contano</h3>
+              <p class="quest-desc">Mindset, libertà finanziaria e il potere del tempo. Il punto di partenza di ogni eroe.</p>
+              <div class="quest-meta">
+                <span>⏱ 12 min</span>
+                <span class="quest-xp">+50 XP</span>
+              </div>
+              <div class="quest-stars">★★★</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="2">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">📊</span>
+              <div class="quest-num">LEZIONE 02</div>
+              <h3 class="quest-name">Entrate, Uscite &amp; Surplus</h3>
+              <p class="quest-desc">Il budget non è una prigione. È la mappa che ti dice dove andare.</p>
+              <div class="quest-meta">
+                <span>⏱ 10 min</span>
+                <span class="quest-xp">+50 XP</span>
+              </div>
+              <div class="quest-stars">★★★</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="3">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🛡</span>
+              <div class="quest-num">LEZIONE 03</div>
+              <h3 class="quest-name">Il Fondo di Emergenza</h3>
+              <p class="quest-desc">Prima di investire, proteggi l'accampamento. Quanto serve? Dove metterlo?</p>
+              <div class="quest-meta">
+                <span>⏱ 8 min</span>
+                <span class="quest-xp">+50 XP</span>
+              </div>
+              <div class="quest-stars">★★★</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="4">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🧭</span>
+              <div class="quest-num">LEZIONE 04</div>
+              <h3 class="quest-name">Obiettivi &amp; Orizzonti</h3>
+              <p class="quest-desc">Non tutti gli obiettivi si raggiungono allo stesso modo. Definisci la tua destinazione.</p>
+              <div class="quest-meta">
+                <span>⏱ 10 min</span>
+                <span class="quest-xp">+50 XP</span>
+              </div>
+              <div class="quest-stars">★★★</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── LINEA 2 ── -->
+      <div class="quest-line fade-in">
+        <div class="line-header">
+          <span class="line-badge green">LINEA 2</span>
+          <span class="line-name">DUNGEON DEL RISCHIO</span>
+          <span class="line-free">GRATIS</span>
+        </div>
+        <div class="quests-row">
+
+          <div class="quest-card unlocked" data-quest="5">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🎲</span>
+              <div class="quest-num">LEZIONE 05</div>
+              <h3 class="quest-name">Cos'è il Rischio?</h3>
+              <p class="quest-desc">Il rischio non è il nemico. L'ignoranza sul rischio lo è.</p>
+              <div class="quest-meta">
+                <span>⏱ 15 min</span>
+                <span class="quest-xp">+75 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="6">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">📉</span>
+              <div class="quest-num">LEZIONE 06</div>
+              <h3 class="quest-name">Volatilità &amp; Rendimento</h3>
+              <p class="quest-desc">Il prezzo del rendimento si chiama volatilità. Puoi imparare ad abitarla.</p>
+              <div class="quest-meta">
+                <span>⏱ 12 min</span>
+                <span class="quest-xp">+75 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="7">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🧠</span>
+              <div class="quest-num">LEZIONE 07</div>
+              <h3 class="quest-name">I tuoi Bias Cognitivi</h3>
+              <p class="quest-desc">Il tuo peggior nemico finanziario sei tu. Ecco come batterlo.</p>
+              <div class="quest-meta">
+                <span>⏱ 14 min</span>
+                <span class="quest-xp">+75 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="8">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">⚖️</span>
+              <div class="quest-num">LEZIONE 08</div>
+              <h3 class="quest-name">Il tuo Profilo di Rischio</h3>
+              <p class="quest-desc">Quanto rischio puoi permetterti? Quanto puoi sopportarne? Non sono la stessa cosa.</p>
+              <div class="quest-meta">
+                <span>⏱ 10 min</span>
+                <span class="quest-xp">+75 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── LINEA 3 ── -->
+      <div class="quest-line fade-in">
+        <div class="line-header">
+          <span class="line-badge">LINEA 3</span>
+          <span class="line-name">ARSENALE DEGLI ASSET</span>
+          <span class="line-free">GRATIS</span>
+        </div>
+        <div class="quests-row">
+
+          <div class="quest-card unlocked" data-quest="9">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">📈</span>
+              <div class="quest-num">LEZIONE 09</div>
+              <h3 class="quest-name">Azioni — Le Società</h3>
+              <p class="quest-desc">Comprare un'azione significa comprare un pezzo di azienda. Davvero.</p>
+              <div class="quest-meta">
+                <span>⏱ 12 min</span>
+                <span class="quest-xp">+80 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="10">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🏛</span>
+              <div class="quest-num">LEZIONE 10</div>
+              <h3 class="quest-name">Obbligazioni — Il Debito</h3>
+              <p class="quest-desc">Lo Stato ti chiede soldi e ti paga un interesse. È davvero così semplice?</p>
+              <div class="quest-meta">
+                <span>⏱ 11 min</span>
+                <span class="quest-xp">+80 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="11">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🏠</span>
+              <div class="quest-num">LEZIONE 11</div>
+              <h3 class="quest-name">Immobiliare — Mattone</h3>
+              <p class="quest-desc">Il mito più duro da sfatare in Italia. Miti, realtà e alternative liquide.</p>
+              <div class="quest-meta">
+                <span>⏱ 13 min</span>
+                <span class="quest-xp">+80 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector"></div></div>
+
+          <div class="quest-card unlocked" data-quest="12">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🌍</span>
+              <div class="quest-num">LEZIONE 12</div>
+              <h3 class="quest-name">Diversificazione Globale</h3>
+              <p class="quest-desc">Non mettere tutte le monete in una borsa. La matematica della diversificazione.</p>
+              <div class="quest-meta">
+                <span>⏱ 14 min</span>
+                <span class="quest-xp">+80 XP</span>
+              </div>
+              <div class="quest-stars">★★☆</div>
+              <span class="quest-btn">GIOCA ▶</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- ── LINEA 4 BOSS ── -->
+      <div class="quest-line fade-in">
+        <div class="line-header">
+          <span class="line-badge boss">BOSS LEVEL</span>
+          <span class="line-name">LA CITTADELLA DEGLI ETF</span>
+          <span class="line-premium">PREMIUM</span>
+        </div>
+        <div class="quests-row">
+
+          <div class="quest-card locked" data-quest="13">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">🗡</span>
+              <div class="quest-num">LEZIONE 13</div>
+              <h3 class="quest-name">Cos'è un ETF?</h3>
+              <p class="quest-desc">Il coltellino svizzero dell'investimento retail. Capiscilo e sei già avanti al 95%.</p>
+              <div class="quest-meta">
+                <span>⏱ 15 min</span>
+                <span class="quest-xp">+100 XP</span>
+              </div>
+              <span class="quest-btn locked-btn">🔒 SBLOCCA</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector dim"></div></div>
+
+          <div class="quest-card locked" data-quest="14">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">📋</span>
+              <div class="quest-num">LEZIONE 14</div>
+              <h3 class="quest-name">Scegliere il tuo ETF</h3>
+              <p class="quest-desc">TER, replica, distributing vs accumulating. La guida pratica senza confusione.</p>
+              <div class="quest-meta">
+                <span>⏱ 18 min</span>
+                <span class="quest-xp">+100 XP</span>
+              </div>
+              <span class="quest-btn locked-btn">🔒 SBLOCCA</span>
+            </div>
+          </div>
+
+          <div class="quest-connector-wrap"><div class="quest-connector dim"></div></div>
+
+          <div class="quest-card locked boss-card" data-quest="15">
+            <div class="quest-card-top"></div>
+            <div class="quest-card-body">
+              <span class="quest-icon">👑</span>
+              <div class="quest-num">BOSS FINALE</div>
+              <h3 class="quest-name">Il Portafoglio Definitivo</h3>
+              <p class="quest-desc">Metti tutto insieme. Costruisci la tua strategia personale e inizia davvero.</p>
+              <div class="quest-meta">
+                <span>⏱ 25 min</span>
+                <span class="quest-xp">+250 XP</span>
+              </div>
+              <span class="quest-btn locked-btn">👑 AFFRONTA IL BOSS</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div><!-- /quest-map -->
+
+    <!-- COMING SOON -->
+    <div class="coming-soon fade-in">
+      <div class="cs-label">▶ PROSSIMAMENTE NEL REGNO</div>
+      <div class="cs-row">
+        <div class="cs-item">
+          <span class="cs-item-icon">📜</span>
+          <span class="cs-item-name">LINEA 5: Le Tasse</span>
+        </div>
+        <div class="cs-item">
+          <span class="cs-item-icon">🏦</span>
+          <span class="cs-item-name">LINEA 6: Previdenza</span>
+        </div>
+        <div class="cs-item">
+          <span class="cs-item-icon">₿</span>
+          <span class="cs-item-name">LINEA 7: Crypto</span>
+        </div>
+        <div class="cs-item">
+          <span class="cs-item-icon">🧬</span>
+          <span class="cs-item-name">LINEA 8: Avanzato</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ═══ I 3 PERCORSI PODCAST ═══ -->
+<section class="section tracks-section" id="podcast">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="pixel-tag">DAL PODCAST</span>
+      <h2 class="section-title">[ 3 PERCORSI DI ASCOLTO ]</h2>
+      <p class="section-sub">Se stai iniziando, non ascoltare a caso. Scegli il percorso giusto per te.</p>
+    </div>
+    <div class="tracks-grid fade-in">
+
+      <div class="track-card">
+        <div class="track-accent"></div>
+        <span class="track-icon">🌱</span>
+        <span class="track-badge">NEOFITI</span>
+        <h3 class="track-title">Dalle basi alla prima asset allocation</h3>
+        <p class="track-desc">Parti da zero. Capisci come funzionano i soldi, perché l'inflazione ti mangia i risparmi, e come costruire il tuo primo portafoglio.</p>
+        <div class="track-ep-count">▶ 12 EPISODI SELEZIONATI</div>
+        <a href="https://www.toobigtofail.it/inizia-qui/" target="_blank" rel="noopener" class="track-btn">ASCOLTA ORA ▶</a>
+      </div>
+
+      <div class="track-card">
+        <div class="track-accent"></div>
+        <span class="track-icon">⚔</span>
+        <span class="track-badge">ESPERTI</span>
+        <h3 class="track-title">ETF complessi, Private Equity e strategie avanzate</h3>
+        <p class="track-desc">Hai già le basi. Vai oltre: factor investing, smart beta, asset alternativi e ottimizzazione fiscale.</p>
+        <div class="track-ep-count">▶ 15 EPISODI SELEZIONATI</div>
+        <a href="https://www.toobigtofail.it/inizia-qui/" target="_blank" rel="noopener" class="track-btn">ASCOLTA ORA ▶</a>
+      </div>
+
+      <div class="track-card">
+        <div class="track-accent"></div>
+        <span class="track-icon">🧠</span>
+        <span class="track-badge">NO-NUMBERS</span>
+        <h3 class="track-title">Finanza comportamentale e psicologia del denaro</h3>
+        <p class="track-desc">I numeri non bastano. Capisci perché prendi le decisioni finanziarie sbagliate e come smettere di sabotarti.</p>
+        <div class="track-ep-count">▶ 10 EPISODI SELEZIONATI</div>
+        <a href="https://www.toobigtofail.it/inizia-qui/" target="_blank" rel="noopener" class="track-btn">ASCOLTA ORA ▶</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ COME FUNZIONA ═══ -->
+<section class="section how-section" id="come-funziona">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="pixel-tag">TUTORIAL</span>
+      <h2 class="section-title">[ COME FUNZIONA ]</h2>
+    </div>
+    <div class="steps-grid fade-in">
+      <div class="step-item">
+        <span class="step-num-big">01</span>
+        <span class="step-icon-big">🗺</span>
+        <h3 class="step-title-sm">SCEGLI IL PERCORSO</h3>
+        <p class="step-desc-sm">Ogni linea affronta un tema: budget, rischio, asset, ETF. Parti dall'inizio o salta al dungeon che ti interessa.</p>
+      </div>
+      <div class="step-item">
+        <span class="step-num-big">02</span>
+        <span class="step-icon-big">📖</span>
+        <h3 class="step-title-sm">COMPLETA LE LEZIONI</h3>
+        <p class="step-desc-sm">10–15 minuti a lezione. Perfetta per il tragitto o la pausa. Niente gergo, niente guru, solo cose utili.</p>
+      </div>
+      <div class="step-item">
+        <span class="step-num-big">03</span>
+        <span class="step-icon-big">⭐</span>
+        <h3 class="step-title-sm">GUADAGNA XP &amp; STELLE</h3>
+        <p class="step-desc-sm">Quiz di fine lezione, stelle e badge. Il tuo profilo investitore cresce con te. Sblocca i livelli avanzati.</p>
+      </div>
+      <div class="step-item">
+        <span class="step-num-big">04</span>
+        <span class="step-icon-big">🚀</span>
+        <h3 class="step-title-sm">PASSA ALL'AZIONE</h3>
+        <p class="step-desc-sm">Ogni percorso si chiude con indicazioni pratiche: quale conto aprire, quali ETF valutare, cosa evitare.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CHI SIAMO ═══ -->
+<section class="section hosts-section" id="chi-siamo">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="pixel-tag">INCONTRO GLI NPC</span>
+      <h2 class="section-title">[ CHI SONO I TUOI GUIDE ]</h2>
+      <p class="section-sub">Tre persone normali che parlano di finanza. Niente giacche e cravatte.</p>
+    </div>
+    <div class="hosts-grid fade-in">
+
+      <div class="host-card">
+        <div class="host-avatar">🧑‍💻</div>
+        <div class="host-name">NICOLA</div>
+        <div class="host-role">THE ITALIAN LEATHER SOFA</div>
+        <p class="host-desc">Va talmente al fondo delle cose che il Titanic gli fa una pippa. Maestro degli investimenti e dell'analisi profonda.</p>
+      </div>
+
+      <div class="host-card">
+        <div class="host-avatar">🧔</div>
+        <div class="host-name">VITTORIO</div>
+        <div class="host-role">FINANZA CAFONA</div>
+        <p class="host-desc">L'uomo del popolo. Conosce ogni trucco finanziario e lo diffonde fino a farsi bannare dal poterlo usare lui stesso. Generoso.</p>
+      </div>
+
+      <div class="host-card">
+        <div class="host-avatar">🧠</div>
+        <div class="host-name">ALAIN</div>
+        <div class="host-role">SALTO MENTALE</div>
+        <p class="host-desc">A cui piace rompere i coglioni mettendo in dubbio ciò a cui tieni di più. Spesso ci riesce bene. Comandante.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FAQ ═══ -->
+<section class="section faq-section" id="faq">
+  <div class="container">
+    <div class="section-header fade-in">
+      <span class="pixel-tag">DOMANDE FREQUENTI</span>
+      <h2 class="section-title">[ FAQ ]</h2>
+    </div>
+    <div class="faq-list fade-in">
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>È davvero tutto gratis?</span>
+          <span class="faq-icon">▶</span>
+        </button>
+        <div class="faq-a">
+          <p>Le prime 3 linee (12 lezioni) sono completamente gratuite e senza registrazione. Le linee avanzate (ETF, Tasse, Previdenza) saranno disponibili con abbonamento premium. Ma il nucleo fondamentale — quello che ti serve per iniziare — è gratis per sempre.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Devo seguire le lezioni in ordine?</span>
+          <span class="faq-icon">▶</span>
+        </button>
+        <div class="faq-a">
+          <p>Le Linee 1 e 2 sono progressive. Le linee sugli asset (Linea 3 in poi) sono modulari: puoi iniziare da azioni, immobiliare o obbligazioni in base al tuo interesse.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Vendete prodotti finanziari o robe simili?</span>
+          <span class="faq-icon">▶</span>
+        </button>
+        <div class="faq-a">
+          <p>No. Mai. Zero. TBTF Academy è indipendente: non riceviamo commissioni da banche, broker o case di fondi. Il nostro unico prodotto è l'informazione. Questa indipendenza è la nostra scelta radicale.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Quanto tempo richiede ogni lezione?</span>
+          <span class="faq-icon">▶</span>
+        </button>
+        <div class="faq-a">
+          <p>8–18 minuti, quiz incluso. Perfetta per il tragitto in metro, la pausa caffè o i 15 minuti prima di dormire. Un giorno alla volta, senza sacrificare ore.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Ho bisogno di conoscenze pregresse?</span>
+          <span class="faq-icon">▶</span>
+        </button>
+        <div class="faq-a">
+          <p>Zero. Partiamo dall'ABC. Niente gergo, niente formule complicate, niente presupposti universitari. Se sai che i soldi esistono, sei già a posto per iniziare.</p>
+        </div>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" aria-expanded="false">
+          <span>Che differenza c'è con il podcast?</span>
+          <span class="faq-icon">▶</span>
+        </button>
+        <div class="faq-a">
+          <p>Il podcast è libero, divertente, spesso caotico — come piace a Vittorio, Nicola e Alain. TBTF Academy è l'estensione strutturata: percorsi progressivi, quiz, obiettivi concreti. Le due cose si completano.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA FINALE ═══ -->
+<section class="section cta-section">
+  <div class="container">
+    <div class="cta-inner fade-in">
+      <h2 class="cta-title">PRONTO A DIVENTARE<br><span>L'EROE DELLE TUE FINANZE?</span></h2>
+      <p class="cta-sub">Unisciti alla community di Too Big To Fail.<br>Finanza personale per tutti. Davvero.</p>
+      <a href="#percorsi" class="btn btn-orange btn-lg">⚔ INIZIA IL PERCORSO</a>
+      <div class="cta-fine">GRATIS · SENZA CARTA DI CREDITO · SENZA BULLSHIT</div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-col-block">
+        <div class="footer-logo-text">TBTF<span>.academy</span></div>
+        <p class="footer-tagline">Un progetto del podcast Too Big To Fail.<br>Finanza personale per tutti. Davvero.<br>Pressapochista, lazzarone e concreto.</p>
+        <a href="https://www.toobigtofail.it/" target="_blank" rel="noopener" class="btn btn-ghost" style="font-size:.4rem; padding:10px 16px;">🌐 VAI AL PODCAST</a>
+      </div>
+      <div class="footer-col-block">
+        <div class="footer-col-title">PERCORSI</div>
+        <a href="#percorsi">Linea 1 — Base Camp</a>
+        <a href="#percorsi">Linea 2 — Rischio</a>
+        <a href="#percorsi">Linea 3 — Asset</a>
+        <a href="#percorsi">Linea 4 — ETF (Premium)</a>
+      </div>
+      <div class="footer-col-block">
+        <div class="footer-col-title">RISORSE</div>
+        <a href="https://www.toobigtofail.it/" target="_blank" rel="noopener">Podcast</a>
+        <a href="#">Newsletter</a>
+        <a href="#">Glossario</a>
+        <a href="https://www.reddit.com/r/TooBigToFailPodcast/" target="_blank" rel="noopener">Reddit Community</a>
+      </div>
+      <div class="footer-col-block">
+        <div class="footer-col-title">LEGALE</div>
+        <a href="#">Privacy Policy</a>
+        <a href="#">Termini di Uso</a>
+        <a href="#">Cookie Policy</a>
+        <a href="#">Disclaimer</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="footer-copy">© 2025 Too Big To Fail Academy. Tutti i diritti riservati.</span>
+      <span class="footer-disclaimer">Nessun consiglio finanziario. Solo educazione.</span>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ MODAL LEZIONE ═══ -->
+<div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-label="Anteprima lezione">
+  <div class="modal-box">
+    <div class="modal-header">
+      <div class="modal-header-title" id="modalTitle">ANTEPRIMA LEZIONE</div>
+      <button class="modal-close" id="modalClose" aria-label="Chiudi">✕ CHIUDI</button>
+    </div>
+    <div class="modal-body" id="modalBody"></div>
+  </div>
+</div>
+
+<script src="lessons.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
